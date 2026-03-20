@@ -202,6 +202,23 @@ const App: React.FC = () => {
           )}
         </div>
 
+        {/* Controls - reduced margin */}
+        <div className="w-full mt-4">
+          <Controls onDirectionChange={(dir) => {
+            setDirection(dir);
+            directionRef.current = dir;
+          }} />
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default App;
+            </div>
+          )}
+        </div>
+
         {/* Controls - integrated with smaller gaps */}
         <Controls 
           currentDirection={direction} 
